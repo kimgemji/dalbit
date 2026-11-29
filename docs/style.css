@@ -1,0 +1,14 @@
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;background:#0f1530;color:#e9ecf8;line-height:1.6}
+header{padding:14px 18px;background:#141c3d;border-bottom:1px solid #26305c}.logo{color:#ffd86b;font-weight:700;text-decoration:none;font-size:18px}
+main{max-width:760px;margin:0 auto;padding:18px}h1{font-size:24px;line-height:1.35}h2{font-size:18px;margin-top:28px;color:#ffd86b}
+a{color:#9fc1ff}.lead{color:#c3c9e6}.crumb{font-size:13px;color:#8c93b8;margin-bottom:6px}
+.list{list-style:none;padding:0}.card{background:#18214a;border:1px solid #26305c;border-radius:12px;padding:12px 14px;margin:10px 0}
+.card .name{font-weight:700;font-size:16px;color:#fff;text-decoration:none}.meta{font-size:12px;color:#ffd86b}.tel{display:inline-block;margin-top:4px}
+.stop{background:#a33;color:#fff;font-size:11px;padding:1px 6px;border-radius:6px}
+.grid{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:8px}
+.grid a{display:block;background:#18214a;border:1px solid #26305c;border-radius:10px;padding:10px;color:#fff;text-decoration:none}.grid span{color:#ffd86b;font-size:13px}
+#q{width:100%;padding:12px;border-radius:10px;border:1px solid #3a4580;background:#0b1026;color:#fff;font-size:16px}
+.info{width:100%;border-collapse:collapse}.info th{text-align:left;width:70px;color:#8c93b8;padding:6px 0;vertical-align:top}.info td{padding:6px 0}
+.btns{display:flex;flex-wrap:wrap;gap:8px}.btn{background:#ffd86b;color:#111;padding:8px 12px;border-radius:8px;text-decoration:none;font-weight:600;font-size:14px}
+.warn{margin-top:30px;font-size:13px;background:#2a1f10;border:1px solid #6b5020;padding:10px;border-radius:10px}
+footer{text-align:center;font-size:12px;color:#7c84a8;padding:24px}
