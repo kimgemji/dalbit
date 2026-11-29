@@ -53,6 +53,7 @@ def page(title, desc, path, body, crumbs=None, jsonld=None):
     depth = path.count("/")
     root = "../" * depth if depth else "./"
     return f"""<!doctype html><html lang="ko"><head><meta charset="utf-8">
+<meta name="google-site-verification" content="bl_mXG3A3uHUiEOoLYOzm1Vi39jvPCLZHe239-JB5Bg" />
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(title)}</title><meta name="description" content="{esc(desc)}">
 <link rel="canonical" href="{esc(url)}">
