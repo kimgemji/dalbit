@@ -1,0 +1,12 @@
+name: site-check
+# 매일 09:00 KST: 배포 사이트 전체 URL 응답, 핵심 요소, 데이터 기준일을 점검. 실패하면 GitHub가 저장소 소유자에게 메일로 알림.
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/check_site.py
