@@ -10,6 +10,6 @@ if git diff --cached --quiet -- data.json; then
   git reset -q; git checkout -q -- . ; echo "NO_CHANGE"
 else
   git -c user.name=kimgemji -c user.email=kimgemji@users.noreply.github.com commit -qm "data: E-gen 갱신 $(TZ=Asia/Seoul date +%F)"
-  git push -q origin main; echo "PUSHED"
+  git push -q origin main; echo "PUSHED"; sleep 120  # Pages 배포 대기
 fi
 python3 scripts/check_site.py || true

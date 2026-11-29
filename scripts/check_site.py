@@ -4,7 +4,15 @@ BASE = "https://kimgemji.github.io/dalbit/"
 MAX_AGE_DAYS = 9
 errors = []
 
-def get(u):
+def get(u, tries=3):
+    import time
+    for i in range(tries):
+        s, b = _get(u)
+        if s == 200 or (s and s < 500): return s, b
+        time.sleep(10)
+    return s, b
+
+def _get(u):
     try:
         r = urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "site-check"}), timeout=30)
         return r.status, r.read().decode("utf-8", "ignore")
