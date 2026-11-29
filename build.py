@@ -53,7 +53,7 @@ def page(title, desc, path, body, crumbs=None, jsonld=None):
     depth = path.count("/")
     root = "../" * depth if depth else "./"
     return f"""<!doctype html><html lang="ko"><head><meta charset="utf-8">
-<meta name="google-site-verification" content="bl_mXG3A3uHUiEOoLYOzm1Vi39jvPCLZHe239-JB5Bg" />
+<meta name="google-site-verification" content="bl_mXG3A8uHUiEOoLYOzm1Vi39jvPCLZHe239-JB5Bg" />
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(title)}</title><meta name="description" content="{esc(desc)}">
 <link rel="canonical" href="{esc(url)}">
@@ -174,6 +174,7 @@ D.filter(d=>d[0].includes(v)||d[1].includes(v)).slice(0,30).forEach(d=>{{res.ins
     sm.append("</urlset>")
     write("sitemap.xml", "\n".join(sm))
     write("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {BASE_URL}/sitemap.xml\n")
+    write("googlee165a3e51b8ea7f9.html", "google-site-verification: googlee165a3e51b8ea7f9.html")
     print(f"{len(rows)} hospitals, {len(urls)} pages")
 
 if __name__ == "__main__":
