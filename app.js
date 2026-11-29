@@ -14,12 +14,14 @@ function todayInfo(hours){
   if(!e) return {label:name.charAt(0)+" 진료 없음",open:false};
   if(e.weeks&&e.weeks.length&&e.weeks.indexOf(Math.ceil(n.day/7))<0) return {label:"오늘("+name.charAt(0)+") 진료 없는 주",open:false};
   var m=/(\d{1,2}):(\d{2})\s*~\s*(\d{1,2}):(\d{2})/.exec(e.time||"");
-  if(!m) return {label:"오늘("+name.charAt(0)+") 등록된 진료시간 없음",open:false};
+  if(!m) return {label:"오늘("+name.charAt(0)+") 등록된 진료시간 없음",open:null,na:true};
   var s=(+m[1])*60+(+m[2]),t=(+m[3])*60+(+m[4]);if(t<=s)t+=1440;
   return {label:"오늘 "+m[0].replace(/\s/g,""),open:n.min>=s&&n.min<t,soon:n.min>=s&&t-n.min<=60&&n.min<t};
 }
 function badge(i){
-  if(!i||i.open===null) return "";
+  if(!i) return "";
+  if(i.na) return '<span class="b na">정보 없음</span>';
+  if(i.open===null) return "";
   if(i.open) return i.soon?'<span class="b soon">곧 마감</span>':'<span class="b on">진료중</span>';
   return '<span class="b off">진료 외 시간</span>';
 }
